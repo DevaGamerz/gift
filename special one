@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Birthday Battakh ji 💛</title>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(to bottom right, #ffd6e0, #ffe3f1);
+      font-family: 'Pacifico', cursive;
+      color: #ff2e63;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      text-align: center;
+    }
+
+    .duck-img {
+      width: 150px;
+      margin-bottom: 20px;
+    }
+
+    .typing-text {
+      font-size: 1.5rem;
+      width: 90%;
+      max-width: 600px;
+      border-right: 3px solid #ff2e63;
+      white-space: nowrap;
+      overflow: hidden;
+      animation: typing 12s steps(100, end), blink-caret 0.75s step-end infinite;
+    }
+
+    @keyframes typing {
+      from { width: 0; }
+      to { width: 100%; }
+    }
+
+    @keyframes blink-caret {
+      from, to { border-color: transparent; }
+      50% { border-color: #ff2e63; }
+    }
+
+    .music {
+      margin-top: 30px;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🎂 Happy Birthday Battakh ji 🦆</h1>
+  <img src="https://i.imgur.com/F1Qw0bY.png" alt="Cute Duck" class="duck-img">
+
+  <div class="typing-text" id="message"></div>
+
+  <div class="music">
+    <iframe width="0" height="0" src="https://www.youtube.com/embed/pjGd1YbPZUc?autoplay=1&loop=1&playlist=pjGd1YbPZUc" 
+    title="Raabta" frameborder="0" allow="autoplay" allowfullscreen></iframe>
+  </div>
+
+  <script>
+    const text = `Happy Birthday, Battakh ji! 💛 Zindagi mein kai log milte hain, par kuch log dil ke itne kareeb ho jaate hain ki unke bina har cheez adhoori lagti hai. Tum waise hi ho. Tumhari baatein, tumhari muskurahat, aur tumhara ‘battakh’ jaisa cute andaz — sab kuch mere din ka best part ban chuka hai. Aaj tumhara special din hai, aur main dua karta hoon ki tumhari zindagi har saal ek nayi khushi, nayi success, aur nayi pyari yaadon se bhari rahe. Tum ho to sab kuch hai. Bas yunhi haste rehna, khilta rehna... kyunki tumhari khushi hi meri khushi hai. 💫`;
+
+    let i = 0;
+    const speed = 50;
+    function typeWriter() {
+      if (i < text.length) {
+        document.getElementById("message").innerHTML += text.charAt(i);
+        i++;
+        setTimeout(typeWriter, speed);
+      }
+    }
+    window.onload = typeWriter;
+  </script>
+
+</body>
+</html>
